@@ -77,7 +77,7 @@
   },
   {
     "title": "Wasm Sync",
-    "image": "/assets/images/thumbnails/wasmsync.webp",
+    "image": "/assets/images/thumbnails/wasm-sync.webp",
     "alt": "Wasm Sync research poster",
     "loading": "lazy",
     "links": [

@@ -76,6 +76,21 @@
     "description": "An interactive educational game to teach young children foundational mathematics through customizable gameplay. Won 1st in track at PawHacks 2024 &amp; featured in <a class=\"text-link\" href=\"https://news.northeastern.edu/2024/03/21/oakland-hackathon-pawhacks/\" target=\"_blank\" aria-label=\"Northeastern Global News PawHacks 2024 Article\" rel=\"noopener noreferrer\">Northeastern Global News</a>"
   },
   {
+    "title": "Wasm Sync",
+    "image": "/assets/images/thumbnails/wasmsync.webp",
+    "alt": "Wasm Sync research poster",
+    "loading": "lazy",
+    "links": [
+      {
+        "icon": "pdf",
+        "title": "Research Poster (PDF)",
+        "href": "/assets/documents/WasmSyncResearchPoster.pdf",
+        "aria": "View the Wasm Sync research poster (PDF)"
+      }
+    ],
+    "description": "Tracing outdated WebAssembly binaries in npm packages back to their source libraries so they can pick up upstream security fixes."
+  },
+  {
     "title": "City Story",
     "image": "/assets/images/thumbnails/city-story.webp",
     "alt": "City Story logo",
